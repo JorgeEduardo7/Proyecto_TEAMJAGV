@@ -1,0 +1,43 @@
+{
+  "indicador": "PIB per cápita (USD corrientes)",
+  "pais": "Bolivia",
+  "fuente": "CEPALSTAT",
+  "datos": [
+    {
+      "año": 2015,
+      "valor": 3124
+    },
+    {
+      "año": 2016,
+      "valor": 3105
+    },
+    {
+      "año": 2017,
+      "valor": 3393
+    },
+    {
+      "año": 2018,
+      "valor": 3549
+    },
+    {
+      "año": 2019,
+      "valor": 3552
+    },
+    {
+      "año": 2020,
+      "valor": 3166
+    },
+    {
+      "año": 2021,
+      "valor": 3582
+    },
+    {
+      "año": 2022,
+      "valor": 3801
+    },
+    {
+      "año": 2023,
+      "valor": 3756
+    }
+  ]
+}

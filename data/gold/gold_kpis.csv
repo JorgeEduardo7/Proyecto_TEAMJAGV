@@ -1,0 +1,5 @@
+﻿kpi_id,nombre,descripcion,valor,unidad,meta,estado,ods,formula,fecha_calculo
+KPI-01,Tasa de Empleabilidad (6 meses),Porcentaje de egresados que consiguen empleo en el área de estudio en ≤6 meses,83.33,%,70.0,✅ En meta,ODS 8,(5 empleados / 6 egresados) × 100,2026-04-06
+KPI-02,Tasa de Deserción Semestral,Porcentaje de estudiantes que abandonan sus estudios,16.67,%,15.0,⚠️ Por encima del límite,ODS 4 / ODS 8,(4 desertores / 24 total) × 100,2026-04-06
+KPI-03,Egresados en Áreas TIC,"De los egresados empleados, % que trabaja en tecnología/TIC",83.33,%,50.0,✅ En meta,ODS 8 / ODS 9,(5 en TIC / 6 empleados) × 100,2026-04-06
+OKR-01,OKR: Incremento Empleabilidad +15%,Objetivo: incrementar tasa de empleabilidad en 15% al cierre del período académico,188.9,% de avance,100.0,✅ Logrado,ODS 8,((83.33% actual - 55.0% baseline) / 15pp meta) × 100,2026-04-06

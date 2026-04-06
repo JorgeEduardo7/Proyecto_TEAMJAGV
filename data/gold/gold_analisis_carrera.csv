@@ -1,0 +1,7 @@
+﻿nombre_carrera,area_conocimiento,es_tic,total_estudiantes,activos,egresados,desertores,promedio_gral,asistencia_pct,tasa_desercion_pct,tasa_egreso_pct
+Administración de Empresas,Administración,0,2,1,1,0,90.32,87.35,0.0,50.0
+Análisis de Datos,TIC,1,7,6,1,0,83.76,80.42,0.0,14.29
+Contaduría Pública,Finanzas,0,3,0,2,1,66.72,77.24,33.33,66.67
+Diseño Gráfico Digital,Arte y Diseño,0,6,3,2,1,71.44,75.59,16.67,33.33
+Ingeniería de Sistemas,TIC,1,3,1,0,2,56.53,62.9,66.67,0.0
+Redes y Telecomunicaciones,TIC,1,3,3,0,0,74.77,87.09,0.0,0.0

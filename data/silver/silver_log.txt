@@ -1,0 +1,94 @@
+[2026-04-06 16:38:52] ============================================================
+[2026-04-06 16:38:52]   CAPA SILVER - INICIO DE LIMPIEZA Y TRANSFORMACIÓN
+[2026-04-06 16:38:52] ============================================================
+[2026-04-06 16:38:52] 
+📌 Procesando: Estudiantes
+[2026-04-06 16:38:52]    Registros cargados: 24
+[2026-04-06 16:38:52]    Duplicados eliminados: 0
+[2026-04-06 16:38:52]    ✅ PASS | EST-01: Códigos de estudiante únicos
+[2026-04-06 16:38:52]    ✅ PASS | EST-02: Promedios en rango [0,100]. Min=32.5
+[2026-04-06 16:38:52]    ✅ PASS | EST-03: Asistencia en rango [0,100]. Min=45.8
+[2026-04-06 16:38:52]    ✅ PASS | EST-04: Estados válidos en todos los registros
+[2026-04-06 16:38:52]    ✅ PASS | EST-05: Sin nulos en promedio_gral después de imputación
+[2026-04-06 16:38:52]    ✅ Estudiantes limpios: 24 registros → /home/claude/bi_educacion_bolivia/data/silver/silver_estudiantes.csv
+[2026-04-06 16:38:52] 
+📌 Procesando: Carreras
+[2026-04-06 16:38:52]    ✅ PASS | CAR-01: IDs de carrera únicos
+[2026-04-06 16:38:52]    ✅ PASS | CAR-02: Duración de carreras en rango razonable
+[2026-04-06 16:38:52]    ✅ Carreras limpias: 6 registros → /home/claude/bi_educacion_bolivia/data/silver/silver_carreras.csv
+[2026-04-06 16:38:52] 
+📌 Procesando: Calificaciones
+[2026-04-06 16:38:52]    Notas inválidas eliminadas: 0
+[2026-04-06 16:38:52]    ✅ PASS | CAL-01: Notas en rango [0,100]
+[2026-04-06 16:38:52]    ✅ PASS | CAL-02: Sin nulos en asistencia
+[2026-04-06 16:38:52]    ✅ PASS | CAL-03: Calificaciones tienen estudiante asignado
+[2026-04-06 16:38:52]    ✅ Calificaciones limpias: 240 registros → /home/claude/bi_educacion_bolivia/data/silver/silver_calificaciones.csv
+[2026-04-06 16:38:52] 
+📌 Procesando: Egresados
+[2026-04-06 16:38:52]    ✅ PASS | EGR-01: Todos los egresados tienen estudiante referenciado
+[2026-04-06 16:38:52]    ✅ PASS | EGR-02: Campo binario empleabilidad válido
+[2026-04-06 16:38:52]    ✅ PASS | EGR-03: Salarios en rango razonable (Bs 1000-30000)
+[2026-04-06 16:38:52]    ✅ Egresados limpios: 6 registros → /home/claude/bi_educacion_bolivia/data/silver/silver_egresados.csv
+[2026-04-06 16:38:52] 
+📌 Procesando: CEPALSTAT (datos externos)
+[2026-04-06 16:38:52]    ✅ desempleo_juvenil_bolivia: 9 registros procesados
+[2026-04-06 16:38:52]    ✅ pib_percapita_bolivia: 9 registros procesados
+[2026-04-06 16:38:52]    ✅ PASS | CEP-01: Sin nulos en valores CEPALSTAT
+[2026-04-06 16:38:52]    ✅ PASS | CEP-02: Años CEPALSTAT en rango válido
+[2026-04-06 16:38:52]    ✅ CEPALSTAT limpio: 18 registros → /home/claude/bi_educacion_bolivia/data/silver/silver_cepalstat.csv
+[2026-04-06 16:38:52] 
+📊 REPORTE DE VALIDACIONES:
+[2026-04-06 16:38:52] 
+   📋 Reporte de validaciones: 15/15 pruebas pasaron.
+[2026-04-06 16:38:52]    Guardado en: /home/claude/bi_educacion_bolivia/data/silver/silver_validaciones.csv
+[2026-04-06 16:38:52] ============================================================
+[2026-04-06 16:38:52]   ✅ CAPA SILVER COMPLETADA
+[2026-04-06 16:38:52]   Archivos en: /home/claude/bi_educacion_bolivia/data/silver
+[2026-04-06 16:38:52] ============================================================
+[2026-04-06 13:04:09] ============================================================
+[2026-04-06 13:04:09]   CAPA SILVER - INICIO DE LIMPIEZA Y TRANSFORMACIÓN
+[2026-04-06 13:04:09] ============================================================
+[2026-04-06 13:04:09] 
+📌 Procesando: Estudiantes
+[2026-04-06 13:04:09]    Registros cargados: 24
+[2026-04-06 13:04:09]    Duplicados eliminados: 0
+[2026-04-06 13:04:09]    ✅ PASS | EST-01: Códigos de estudiante únicos
+[2026-04-06 13:04:09]    ✅ PASS | EST-02: Promedios en rango [0,100]. Min=32.5
+[2026-04-06 13:04:09]    ✅ PASS | EST-03: Asistencia en rango [0,100]. Min=45.8
+[2026-04-06 13:04:09]    ✅ PASS | EST-04: Estados válidos en todos los registros
+[2026-04-06 13:04:09]    ✅ PASS | EST-05: Sin nulos en promedio_gral después de imputación
+[2026-04-06 13:04:09]    ✅ Estudiantes limpios: 24 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\silver\silver_estudiantes.csv
+[2026-04-06 13:04:09] 
+📌 Procesando: Carreras
+[2026-04-06 13:04:09]    ✅ PASS | CAR-01: IDs de carrera únicos
+[2026-04-06 13:04:09]    ✅ PASS | CAR-02: Duración de carreras en rango razonable
+[2026-04-06 13:04:09]    ✅ Carreras limpias: 6 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\silver\silver_carreras.csv
+[2026-04-06 13:04:09] 
+📌 Procesando: Calificaciones
+[2026-04-06 13:04:09]    Notas inválidas eliminadas: 0
+[2026-04-06 13:04:09]    ✅ PASS | CAL-01: Notas en rango [0,100]
+[2026-04-06 13:04:09]    ✅ PASS | CAL-02: Sin nulos en asistencia
+[2026-04-06 13:04:09]    ✅ PASS | CAL-03: Calificaciones tienen estudiante asignado
+[2026-04-06 13:04:09]    ✅ Calificaciones limpias: 240 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\silver\silver_calificaciones.csv
+[2026-04-06 13:04:09] 
+📌 Procesando: Egresados
+[2026-04-06 13:04:09]    ✅ PASS | EGR-01: Todos los egresados tienen estudiante referenciado
+[2026-04-06 13:04:09]    ✅ PASS | EGR-02: Campo binario empleabilidad válido
+[2026-04-06 13:04:09]    ✅ PASS | EGR-03: Salarios en rango razonable (Bs 1000-30000)
+[2026-04-06 13:04:09]    ✅ Egresados limpios: 6 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\silver\silver_egresados.csv
+[2026-04-06 13:04:09] 
+📌 Procesando: CEPALSTAT (datos externos)
+[2026-04-06 13:04:09]    ✅ desempleo_juvenil_bolivia: 9 registros procesados
+[2026-04-06 13:04:09]    ✅ pib_percapita_bolivia: 9 registros procesados
+[2026-04-06 13:04:09]    ✅ PASS | CEP-01: Sin nulos en valores CEPALSTAT
+[2026-04-06 13:04:09]    ✅ PASS | CEP-02: Años CEPALSTAT en rango válido
+[2026-04-06 13:04:09]    ✅ CEPALSTAT limpio: 18 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\silver\silver_cepalstat.csv
+[2026-04-06 13:04:09] 
+📊 REPORTE DE VALIDACIONES:
+[2026-04-06 13:04:09] 
+   📋 Reporte de validaciones: 15/15 pruebas pasaron.
+[2026-04-06 13:04:09]    Guardado en: E:\Inteligencia de Negocios\bi_educacion_bolivia\data\silver\silver_validaciones.csv
+[2026-04-06 13:04:09] ============================================================
+[2026-04-06 13:04:09]   ✅ CAPA SILVER COMPLETADA
+[2026-04-06 13:04:09]   Archivos en: E:\Inteligencia de Negocios\bi_educacion_bolivia\data\silver
+[2026-04-06 13:04:09] ============================================================

@@ -1,0 +1,43 @@
+{
+  "indicador": "Tasa de desocupación juvenil (%)",
+  "pais": "Bolivia",
+  "fuente": "CEPALSTAT",
+  "datos": [
+    {
+      "año": 2015,
+      "valor": 8.9
+    },
+    {
+      "año": 2016,
+      "valor": 9.2
+    },
+    {
+      "año": 2017,
+      "valor": 8.7
+    },
+    {
+      "año": 2018,
+      "valor": 8.1
+    },
+    {
+      "año": 2019,
+      "valor": 7.8
+    },
+    {
+      "año": 2020,
+      "valor": 14.3
+    },
+    {
+      "año": 2021,
+      "valor": 11.2
+    },
+    {
+      "año": 2022,
+      "valor": 9.5
+    },
+    {
+      "año": 2023,
+      "valor": 8.6
+    }
+  ]
+}

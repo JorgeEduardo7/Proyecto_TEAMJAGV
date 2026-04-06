@@ -1,0 +1,7 @@
+﻿id_egresado,id_estudiante,fecha_egreso,empresa_trabajo,sector_empresa,cargo,salario_mensual_bs,meses_para_empleo,empleado_area_tic,ciudad_trabajo
+1,15,2024-11-15,Softland,Software,Analista de Datos,8332.94,7,1,La Paz
+2,16,2024-12-15,Softland,Software,Sin empleo,4661.55,2,1,Tarija
+3,17,2024-07-15,Softland,Software,Analista de Datos,6452.87,2,1,Santa Cruz
+4,18,2023-09-15,Softland,Software,Técnico de Sistemas,7623.01,1,1,Tarija
+5,19,2023-08-15,YPFB,Energía,Desarrollador,6186.78,3,0,Tarija
+6,20,2024-10-15,INE Bolivia,Gobierno,Técnico de Sistemas,5264.93,2,1,Santa Cruz

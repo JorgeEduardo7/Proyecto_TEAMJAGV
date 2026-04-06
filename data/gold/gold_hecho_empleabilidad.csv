@@ -1,0 +1,7 @@
+﻿id_tiempo,id_dim_estudiante,id_dim_carrera,id_dim_empresa,empleado,empleado_area_tic,meses_para_empleo,salario_mensual_bs,promedio_gral,asistencia_pct,id_hecho
+20242,15,2,1,0,1,7,8332.94,94.91,69.56,1
+20242,16,5,1,1,1,2,4661.55,81.96,91.14,2
+20242,17,6,1,1,1,2,6452.87,94.86,82.46,3
+20232,18,4,1,1,1,1,7623.01,90.97,89.78,4
+20232,19,6,2,1,0,3,6186.78,60.11,88.83,5
+20242,20,5,3,1,1,2,5264.93,70.45,86.09,6

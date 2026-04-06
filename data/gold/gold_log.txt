@@ -1,0 +1,92 @@
+[2026-04-06 16:38:59] ============================================================
+[2026-04-06 16:38:59]   CAPA GOLD - MODELADO ESTRELLA Y KPIs
+[2026-04-06 16:38:59] ============================================================
+[2026-04-06 16:38:59] 📂 Cargando datos Silver...
+[2026-04-06 16:38:59]    ✅ estudiantes: 24 registros
+[2026-04-06 16:38:59]    ✅ carreras: 6 registros
+[2026-04-06 16:38:59]    ✅ calificaciones: 240 registros
+[2026-04-06 16:38:59]    ✅ egresados: 6 registros
+[2026-04-06 16:38:59]    ✅ cepalstat: 18 registros
+[2026-04-06 16:38:59] 
+⭐ Construyendo: DimTiempo
+[2026-04-06 16:38:59]    ✅ DimTiempo: 22 registros → /home/claude/bi_educacion_bolivia/data/gold/gold_dim_tiempo.csv
+[2026-04-06 16:38:59] 
+⭐ Construyendo: DimEstudiante
+[2026-04-06 16:38:59]    ✅ DimEstudiante: 24 registros → /home/claude/bi_educacion_bolivia/data/gold/gold_dim_estudiante.csv
+[2026-04-06 16:38:59] 
+⭐ Construyendo: DimCarrera
+[2026-04-06 16:38:59]    ✅ DimCarrera: 6 registros → /home/claude/bi_educacion_bolivia/data/gold/gold_dim_carrera.csv
+[2026-04-06 16:38:59] 
+⭐ Construyendo: DimEmpresa
+[2026-04-06 16:38:59]    ✅ DimEmpresa: 3 registros → /home/claude/bi_educacion_bolivia/data/gold/gold_dim_empresa.csv
+[2026-04-06 16:38:59] 
+ Construyendo: HechoEmpleabilidad
+[2026-04-06 16:38:59]    ✅ HechoEmpleabilidad: 6 registros → /home/claude/bi_educacion_bolivia/data/gold/gold_hecho_empleabilidad.csv
+[2026-04-06 16:38:59] 
+ Construyendo: HechoDesercion
+[2026-04-06 16:38:59]    ✅ HechoDesercion: 4 registros → /home/claude/bi_educacion_bolivia/data/gold/gold_hecho_desercion.csv
+[2026-04-06 16:38:59] 
+ Calculando KPIs y OKR...
+[2026-04-06 16:38:59] 
+    KPI 1 - Empleabilidad a 6 meses:  83.33%  (meta: 70%)
+[2026-04-06 16:38:59]     KPI 2 - Tasa de Deserción:         16.67%  (meta: ≤15%)
+[2026-04-06 16:38:59]     KPI 3 - Egresados en TIC:          83.33%  (meta: 50%)
+[2026-04-06 16:38:59]     OKR   - Progreso empleabilidad:    188.9%
+[2026-04-06 16:38:59] 
+   ✅ KPIs guardados → /home/claude/bi_educacion_bolivia/data/gold/gold_kpis.csv
+[2026-04-06 16:38:59] 
+ Calculando análisis por carrera...
+[2026-04-06 16:38:59]    ✅ Análisis por carrera: 6 carreras → /home/claude/bi_educacion_bolivia/data/gold/gold_analisis_carrera.csv
+[2026-04-06 16:38:59] 
+ Calculando tendencia de empleabilidad + CEPALSTAT...
+[2026-04-06 16:38:59]    ✅ Tendencia empleabilidad: 2 períodos → /home/claude/bi_educacion_bolivia/data/gold/gold_tendencia_empleabilidad.csv
+[2026-04-06 16:38:59] ============================================================
+[2026-04-06 16:38:59]   ✅ CAPA GOLD COMPLETADA
+[2026-04-06 16:38:59]   Archivos en: /home/claude/bi_educacion_bolivia/data/gold
+[2026-04-06 16:38:59] ============================================================
+[2026-04-06 13:04:10] ============================================================
+[2026-04-06 13:04:10]   CAPA GOLD - MODELADO ESTRELLA Y KPIs
+[2026-04-06 13:04:10] ============================================================
+[2026-04-06 13:04:10] 📂 Cargando datos Silver...
+[2026-04-06 13:04:10]    ✅ estudiantes: 24 registros
+[2026-04-06 13:04:10]    ✅ carreras: 6 registros
+[2026-04-06 13:04:10]    ✅ calificaciones: 240 registros
+[2026-04-06 13:04:10]    ✅ egresados: 6 registros
+[2026-04-06 13:04:10]    ✅ cepalstat: 18 registros
+[2026-04-06 13:04:10] 
+⭐ Construyendo: DimTiempo
+[2026-04-06 13:04:10]    ✅ DimTiempo: 22 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold\gold_dim_tiempo.csv
+[2026-04-06 13:04:10] 
+⭐ Construyendo: DimEstudiante
+[2026-04-06 13:04:10]    ✅ DimEstudiante: 24 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold\gold_dim_estudiante.csv
+[2026-04-06 13:04:10] 
+⭐ Construyendo: DimCarrera
+[2026-04-06 13:04:10]    ✅ DimCarrera: 6 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold\gold_dim_carrera.csv
+[2026-04-06 13:04:10] 
+⭐ Construyendo: DimEmpresa
+[2026-04-06 13:04:10]    ✅ DimEmpresa: 3 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold\gold_dim_empresa.csv
+[2026-04-06 13:04:10] 
+📊 Construyendo: HechoEmpleabilidad
+[2026-04-06 13:04:10]    ✅ HechoEmpleabilidad: 6 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold\gold_hecho_empleabilidad.csv
+[2026-04-06 13:04:10] 
+📊 Construyendo: HechoDesercion
+[2026-04-06 13:04:10]    ✅ HechoDesercion: 4 registros → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold\gold_hecho_desercion.csv
+[2026-04-06 13:04:10] 
+📈 Calculando KPIs y OKR...
+[2026-04-06 13:04:10] 
+    KPI 1 - Empleabilidad a 6 meses:  83.33%  (meta: 70%)
+[2026-04-06 13:04:10]     KPI 2 - Tasa de Deserción:         16.67%  (meta: ≤15%)
+[2026-04-06 13:04:10]     KPI 3 - Egresados en TIC:          83.33%  (meta: 50%)
+[2026-04-06 13:04:10]     OKR   - Progreso empleabilidad:    188.9%
+[2026-04-06 13:04:10] 
+   ✅ KPIs guardados → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold\gold_kpis.csv
+[2026-04-06 13:04:10] 
+📈 Calculando análisis por carrera...
+[2026-04-06 13:04:10]    ✅ Análisis por carrera: 6 carreras → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold\gold_analisis_carrera.csv
+[2026-04-06 13:04:10] 
+📈 Calculando tendencia de empleabilidad + CEPALSTAT...
+[2026-04-06 13:04:10]    ✅ Tendencia empleabilidad: 2 períodos → E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold\gold_tendencia_empleabilidad.csv
+[2026-04-06 13:04:10] ============================================================
+[2026-04-06 13:04:10]   ✅ CAPA GOLD COMPLETADA
+[2026-04-06 13:04:10]   Archivos en: E:\Inteligencia de Negocios\bi_educacion_bolivia\data\gold
+[2026-04-06 13:04:10] ============================================================

@@ -1,0 +1,31 @@
+[2026-04-06 16:38:49] ============================================================
+[2026-04-06 16:38:49]   CAPA BRONZE - INICIO DE INGESTA
+[2026-04-06 16:38:49] ============================================================
+[2026-04-06 16:38:49] 📂 Iniciando extracción desde SQL Server...
+[2026-04-06 16:38:49]    ⚠️  Sin conexión SQL Server (No module named 'sqlalchemy'). Generando datos sintéticos...
+[2026-04-06 16:38:49]    ✅ Datos sintéticos generados correctamente.
+[2026-04-06 16:38:49] 🌐 Iniciando extracción desde CEPALSTAT...
+[2026-04-06 16:38:49]    ⚠️  Error CEPALSTAT (desempleo_juvenil_bolivia): HTTPSConnectionPool(host='api.cepal.org', port=443): Max retries exceeded with url: /api/v1/indicator/2030/data?country=BOL&format=json (Caused by NameResolutionError("HTTPSConnection(host='api.cepal.org', port=443): Failed to resolve 'api.cepal.org' ([Errno -3] Temporary failure in name resolution)")). Usando datos históricos embebidos.
+[2026-04-06 16:38:49]    ✅ Fallback CEPALSTAT guardado: /home/claude/bi_educacion_bolivia/bronze/../data/raw/bronze_desempleo_juvenil_bolivia.json
+[2026-04-06 16:38:49]    ⚠️  Error CEPALSTAT (pib_percapita_bolivia): HTTPSConnectionPool(host='api.cepal.org', port=443): Max retries exceeded with url: /api/v1/indicator/1/data?country=BOL&format=json (Caused by NameResolutionError("HTTPSConnection(host='api.cepal.org', port=443): Failed to resolve 'api.cepal.org' ([Errno -3] Temporary failure in name resolution)")). Usando datos históricos embebidos.
+[2026-04-06 16:38:49]    ✅ Fallback CEPALSTAT guardado: /home/claude/bi_educacion_bolivia/bronze/../data/raw/bronze_pib_percapita_bolivia.json
+[2026-04-06 16:38:49] ============================================================
+[2026-04-06 16:38:49]   ✅ CAPA BRONZE COMPLETADA
+[2026-04-06 16:38:49]   Archivos en: /home/claude/bi_educacion_bolivia/data/raw
+[2026-04-06 16:38:49] ============================================================
+[2026-04-06 13:04:07] ============================================================
+[2026-04-06 13:04:07]   CAPA BRONZE - INICIO DE INGESTA
+[2026-04-06 13:04:07] ============================================================
+[2026-04-06 13:04:07] 📂 Iniciando extracción desde SQL Server...
+[2026-04-06 13:04:08]    ⚠️  Sin conexión SQL Server ((pyodbc.InterfaceError) ('28000', "[28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'sa'. (18456) (SQLDriverConnect); [28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'sa'. (18456)")
+(Background on this error at: https://sqlalche.me/e/20/rvf5)). Generando datos sintéticos...
+[2026-04-06 13:04:08]    ✅ Datos sintéticos generados correctamente.
+[2026-04-06 13:04:08] 🌐 Iniciando extracción desde CEPALSTAT...
+[2026-04-06 13:04:08]    ⚠️  Error CEPALSTAT (desempleo_juvenil_bolivia): HTTPSConnectionPool(host='api.cepal.org', port=443): Max retries exceeded with url: /api/v1/indicator/2030/data?country=BOL&format=json (Caused by NameResolutionError("HTTPSConnection(host='api.cepal.org', port=443): Failed to resolve 'api.cepal.org' ([Errno 11001] getaddrinfo failed)")). Usando datos históricos embebidos.
+[2026-04-06 13:04:08]    ✅ Fallback CEPALSTAT guardado: E:\Inteligencia de Negocios\bi_educacion_bolivia\bronze\..\data\raw\bronze_desempleo_juvenil_bolivia.json
+[2026-04-06 13:04:08]    ⚠️  Error CEPALSTAT (pib_percapita_bolivia): HTTPSConnectionPool(host='api.cepal.org', port=443): Max retries exceeded with url: /api/v1/indicator/1/data?country=BOL&format=json (Caused by NameResolutionError("HTTPSConnection(host='api.cepal.org', port=443): Failed to resolve 'api.cepal.org' ([Errno 11001] getaddrinfo failed)")). Usando datos históricos embebidos.
+[2026-04-06 13:04:08]    ✅ Fallback CEPALSTAT guardado: E:\Inteligencia de Negocios\bi_educacion_bolivia\bronze\..\data\raw\bronze_pib_percapita_bolivia.json
+[2026-04-06 13:04:08] ============================================================
+[2026-04-06 13:04:08]   ✅ CAPA BRONZE COMPLETADA
+[2026-04-06 13:04:08]   Archivos en: E:\Inteligencia de Negocios\bi_educacion_bolivia\data\raw
+[2026-04-06 13:04:08] ============================================================

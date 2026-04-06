@@ -1,0 +1,25 @@
+﻿id_dim_estudiante,codigo_est,nombre_completo,genero,ciudad_origen,grupo_edad,carrera_es_tic,año_ingreso,estado
+1,2020-001,Carlos Mamani,Masculino,Bermejo,24-26,0,2020,Activo
+2,2020-002,Lucía Flores,Masculino,Tarija,21-23,1,2020,Activo
+3,2020-003,Juan Quispe,Femenino,Tarija,21-23,1,2020,Activo
+4,2020-004,María Condori,Femenino,Entre Ríos,24-26,1,2020,Activo
+5,2020-005,Pedro Vargas,Masculino,Entre Ríos,24-26,1,2020,Activo
+6,2020-006,Ana Salinas,Masculino,Villamontes,24-26,0,2020,Activo
+7,2021-001,Roberto Choque,Masculino,Bermejo,21-23,1,2021,Activo
+8,2021-002,Sofía Torrez,Femenino,Tarija,24-26,1,2021,Activo
+9,2021-003,Diego Aguilar,Femenino,Bermejo,24-26,0,2021,Activo
+10,2021-004,Valentina Rojas,Masculino,Villamontes,21-23,1,2021,Activo
+11,2021-005,Marcos Zenteno,Masculino,Yacuiba,21-23,1,2021,Activo
+12,2021-006,Camila Paz,Femenino,Bermejo,21-23,1,2021,Activo
+13,2022-001,Andrés Cruz,Masculino,Bermejo,21-23,0,2022,Activo
+14,2022-002,Isabella Lima,Femenino,Entre Ríos,21-23,1,2022,Activo
+15,2022-003,Sebastián Morales,Masculino,Tarija,21-23,1,2022,Egresado
+16,2022-004,Daniela Soto,Femenino,Entre Ríos,21-23,0,2022,Egresado
+17,2022-005,Gabriel Arce,Masculino,Tarija,21-23,0,2022,Egresado
+18,2022-006,Natalia Gutierrez,Masculino,Entre Ríos,24-26,0,2022,Egresado
+19,2023-001,Kevin Vaca,Masculino,Bermejo,24-26,0,2023,Egresado
+20,2023-002,Fernanda Cáceres,Masculino,Yacuiba,21-23,0,2023,Egresado
+21,2023-003,Luis Ibáñez,Masculino,Entre Ríos,24-26,1,2023,Desertor
+22,2023-004,Alejandra Salces,Masculino,Bermejo,24-26,1,2023,Desertor
+23,2023-005,Mateo Orellana,Femenino,Tarija,21-23,0,2023,Desertor
+24,2023-006,Valeria Mendoza,Masculino,Villamontes,21-23,0,2023,Desertor

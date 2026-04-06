@@ -1,0 +1,7 @@
+﻿id_dim_carrera,nombre_carrera,area_conocimiento,es_tic,duracion_semestres
+1,Ingeniería de Sistemas,TIC,1,10
+2,Análisis de Datos,TIC,1,8
+3,Redes y Telecomunicaciones,TIC,1,8
+4,Administración de Empresas,Administración,0,8
+5,Contaduría Pública,Finanzas,0,8
+6,Diseño Gráfico Digital,Arte y Diseño,0,6

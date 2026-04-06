@@ -1,0 +1,16 @@
+﻿validacion,estado,descripcion,ok
+EST-01,✅ PASS,Códigos de estudiante únicos,True
+EST-02,✅ PASS,"Promedios en rango [0,100]. Min=32.5",True
+EST-03,✅ PASS,"Asistencia en rango [0,100]. Min=45.8",True
+EST-04,✅ PASS,Estados válidos en todos los registros,True
+EST-05,✅ PASS,Sin nulos en promedio_gral después de imputación,True
+CAR-01,✅ PASS,IDs de carrera únicos,True
+CAR-02,✅ PASS,Duración de carreras en rango razonable,True
+CAL-01,✅ PASS,"Notas en rango [0,100]",True
+CAL-02,✅ PASS,Sin nulos en asistencia,True
+CAL-03,✅ PASS,Calificaciones tienen estudiante asignado,True
+EGR-01,✅ PASS,Todos los egresados tienen estudiante referenciado,True
+EGR-02,✅ PASS,Campo binario empleabilidad válido,True
+EGR-03,✅ PASS,Salarios en rango razonable (Bs 1000-30000),True
+CEP-01,✅ PASS,Sin nulos en valores CEPALSTAT,True
+CEP-02,✅ PASS,Años CEPALSTAT en rango válido,True

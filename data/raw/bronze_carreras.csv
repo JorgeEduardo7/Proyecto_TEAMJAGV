@@ -1,0 +1,7 @@
+﻿id_carrera,nombre_carrera,area_conocimiento,duracion_semestres,activa
+1,Ingeniería de Sistemas,TIC,10,1
+2,Análisis de Datos,TIC,8,1
+3,Redes y Telecomunicaciones,TIC,8,1
+4,Administración de Empresas,Administración,8,1
+5,Contaduría Pública,Finanzas,8,1
+6,Diseño Gráfico Digital,Arte y Diseño,6,1

@@ -1,0 +1,25 @@
+﻿id_estudiante,codigo_est,nombre,apellido,fecha_nacimiento,ciudad_origen,genero,id_carrera,semestre_ingreso,año_ingreso,estado,promedio_gral,asistencia_pct
+1,2020-001,Carlos,Mamani,2002-04-08,Bermejo,M,6,1,2020,Activo,82.38,65.83
+2,2020-002,Lucía,Flores,2004-07-02,Tarija,M,2,1,2020,Activo,85.92,83.0
+3,2020-003,Juan,Quispe,2004-04-23,Tarija,F,2,1,2020,Activo,68.14,84.87
+4,2020-004,María,Condori,2000-03-23,Entre Ríos,F,3,1,2020,Activo,75.72,74.18
+5,2020-005,Pedro,Vargas,2002-02-03,Entre Ríos,M,3,1,2020,Activo,65.44,96.59
+6,2020-006,Ana,Salinas,2000-12-15,Villamontes,M,4,1,2020,Activo,89.66,84.92
+7,2021-001,Roberto,Choque,2004-06-19,Bermejo,M,1,1,2021,Activo,62.76,74.67
+8,2021-002,Sofía,Torrez,2000-04-28,Tarija,F,3,1,2021,Activo,83.14,90.51
+9,2021-003,Diego,Aguilar,2001-06-12,Bermejo,F,6,1,2021,Activo,75.87,92.53
+10,2021-004,Valentina,Rojas,2004-11-06,Villamontes,M,2,1,2021,Activo,92.78,86.39
+11,2021-005,Marcos,Zenteno,2004-04-22,Yacuiba,M,2,1,2021,Activo,76.18,73.91
+12,2021-006,Camila,Paz,2003-05-03,Bermejo,F,2,1,2021,Activo,88.76,91.57
+13,2022-001,Andrés,Cruz,2003-03-09,Bermejo,M,6,1,2022,Activo,82.94,78.06
+14,2022-002,Isabella,Lima,2004-07-19,Entre Ríos,F,2,1,2022,Activo,79.65,73.67
+15,2022-003,Sebastián,Morales,2003-02-25,Tarija,M,2,1,2022,Egresado,94.91,69.56
+16,2022-004,Daniela,Soto,2003-10-03,Entre Ríos,F,5,1,2022,Egresado,81.96,91.14
+17,2022-005,Gabriel,Arce,2004-01-22,Tarija,M,6,1,2022,Egresado,94.86,82.46
+18,2022-006,Natalia,Gutierrez,2002-02-10,Entre Ríos,M,4,1,2022,Egresado,90.97,89.78
+19,2023-001,Kevin,Vaca,2002-09-25,Bermejo,M,6,1,2023,Egresado,60.11,88.83
+20,2023-002,Fernanda,Cáceres,2004-04-05,Yacuiba,M,5,1,2023,Egresado,70.45,86.09
+21,2023-003,Luis,Ibáñez,2000-10-11,Entre Ríos,M,1,1,2023,Desertor,53.74,57.67
+22,2023-004,Alejandra,Salces,2002-04-02,Bermejo,M,1,1,2023,Desertor,53.09,56.36
+23,2023-005,Mateo,Orellana,2004-03-05,Tarija,F,5,1,2023,Desertor,47.76,54.48
+24,2023-006,Valeria,Mendoza,2004-07-07,Villamontes,M,6,1,2023,Desertor,32.46,45.83
